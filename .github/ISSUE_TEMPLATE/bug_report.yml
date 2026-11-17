@@ -1,0 +1,67 @@
+name: Informar un error
+description: Reportar problemas reproducibles de Academic Pet y sus partidas.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por revisar Academic Pet. Antes de adjuntar un respaldo JSON,
+        elimina nombres y datos personales. No compartas contraseñas ni tokens.
+  - type: textarea
+    id: summary
+    attributes:
+      label: ¿Qué ocurrió?
+      description: Describe el problema en una o dos frases.
+      placeholder: "Al elegir Construir con bloques se abre otro desafío."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. Crear una partida de Kínder.
+        2. Seleccionar una estación del entorno.
+        3. Observar el panel de preguntas.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado y observado
+      description: Indica qué esperabas y qué ocurrió realmente.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión o commit
+      placeholder: "v0.12.0 / SHA de GitHub"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma
+      options:
+        - Navegador de escritorio
+        - Android
+        - iPhone o iPad
+        - PWA instalada
+        - Otra
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Navegador, sistema, pantalla y estado de la partida
+      description: Indica también si se reproduce tras recargar; no incluyas información personal.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: He retirado datos personales de los archivos y capturas.
+          required: true

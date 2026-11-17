@@ -1,7 +1,22 @@
-# Pruebas y próximos controles
+# Pruebas y próximos controles — Academic Pet v0.12.0
 
-Suite Node ejecutada con `npm test` tras compilar la app. Pruebas nuevas en `area-routes.test.mjs`: 9 especies, 126 misiones, 18 cierres, compatibilidad con 7 IDs antiguos, recompensas únicas, cambios de rama y validación de guardado.
+El proyecto cuenta con pruebas automatizadas de motor, necesidades, persistencia, rutas por área, 90 casos aplicados, secuencias de aprendizaje, identidad, documentación y correspondencia de estaciones.
 
-El número de pruebas no debe copiarse sin volver a ejecutar el commit: consultar GitHub Actions. Para el estado v0.10.0 se documentaron **71 pruebas locales**, incluidas dos comprobaciones de documentación.
+## Ejecución local y continua
 
-Pendiente: pruebas reales de navegador/móvil y PWA, accesibilidad, migraciones, balance longitudinal y revisión pedagógica. Consultar [criterios de aceptación](../docs/04-calidad/PRUEBAS_Y_ACEPTACION.md).
+```bash
+npm install
+npm run typecheck
+npm test
+npm run build
+```
+
+- `npm test` ejecuta el build y la suite de `tests/*.test.mjs`.
+- El workflow `.github/workflows/check.yml` valida automáticamente cada push y pull request.
+- La cifra de pruebas cambia al añadir nuevas comprobaciones; consultar GitHub Actions del commit actual en lugar de citar conteos históricos.
+
+## Verificación manual aún necesaria
+
+En [VERIFICACION_MANUAL.md](../docs/04-calidad/VERIFICACION_MANUAL.md) se documentan escenarios verificables para las nueve mascotas, las catorce etapas, sus seis estaciones, los cinco retos, las rutas por área, PWA, importación/exportación y accesibilidad.
+
+**No confundir:** haber pasado tests de Node no certifica interacciones de navegador, instalación PWA, usabilidad para niñas y niños, calidad pedagógica o equilibrio de largo plazo.

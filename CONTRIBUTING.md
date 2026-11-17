@@ -35,6 +35,9 @@ Antes de modificar un contrato público, leer [Contratos y comentarios](docs/03-
 
 ## Verificar
 
+Cada cambio de interfaz debe incluir el procedimiento exacto para reproducirlo y la evidencia de una prueba manual en navegador, o señalar expresamente por qué no fue posible. Utiliza la [guía de verificación](docs/04-calidad/VERIFICACION_MANUAL.md) y la [plantilla de pull request](.github/pull_request_template.md). Si se modifica persistencia, explica qué ocurre con los guardados anteriores.
+
+
 ```bash
 npm install
 npm run typecheck

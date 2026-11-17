@@ -49,6 +49,9 @@ Servidor de desarrollo: `http://localhost:4173`. Compilación de publicación: `
 
 ## Guía para revisar el repositorio
 
+Para revisar fallas o proponer mejoras, consulta la [guía de verificación manual](docs/04-calidad/VERIFICACION_MANUAL.md) y usa las [plantillas de incidencias](.github/ISSUE_TEMPLATE/bug_report.yml) y [revisión de cambios](.github/pull_request_template.md). El código está comentado con énfasis en invariantes y compatibilidad; no se ha validado visualmente todo el juego en dispositivos reales.
+
+
 | Componente | Responsabilidad |
 |---|---|
 | `src/data/catalog.ts` y `stage-activities.ts` | Áreas, etapas, actividades, cuidados y balance ficticio |

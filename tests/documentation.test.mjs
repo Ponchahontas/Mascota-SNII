@@ -67,3 +67,20 @@ test('portadas y guías activas mantienen la versión y un índice Markdown vál
   assert.match(index, /\| Objetivo \| Documento \|\r?\n\|\s*[-:]+\s*\|\s*[-:]+\s*\|/);
   assert.ok(existsSync('docs/03-tecnica/CONTRATOS_Y_COMENTARIOS.md'));
 });
+
+
+test('la guía manual y las plantillas de colaboración están presentes', () => {
+  // Mantener estos recursos en GitHub ayuda a que errores de interfaz,
+  // guardado y contenido se informen con pasos reproducibles.
+  const manual = 'docs/04-calidad/VERIFICACION_MANUAL.md';
+  const pr = '.github/pull_request_template.md';
+  const issue = '.github/ISSUE_TEMPLATE/bug_report.yml';
+  for (const file of [manual, pr, issue]) {
+    assert.ok(existsSync(file), 'Falta ' + file);
+    assert.ok(readFileSync(file, 'utf8').length > 350, 'Guía incompleta: ' + file);
+  }
+  assert.match(readFileSync(manual, 'utf8'), /126 misiones de campo/);
+  assert.match(readFileSync(manual, 'utf8'), /NO PROBADO/);
+  assert.match(readFileSync(pr, 'utf8'), /migración necesaria/);
+  assert.match(readFileSync(issue, 'utf8'), /Pasos para reproducir/);
+});

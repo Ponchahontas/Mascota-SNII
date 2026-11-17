@@ -10,6 +10,9 @@ La suite `tests/text-quality.test.mjs` incorpora comprobaciones de duplicaciones
 
 ## Pendiente de validación humana
 
+Usa el [recorrido de verificación manual](VERIFICACION_MANUAL.md) para registrar por separado la versión, navegador, dispositivo, pasos, resultado y prueba visual. No asumir que los casos de prueba de Node verifican lo que aparece en pantalla.
+
+
 1. Seleccionar nueve especies desde una partida nueva y verificar que ninguna se muestre como otra.
 2. Abrir seis estaciones por nivel, responder cinco preguntas y comprobar los aciertos tras recargar.
 3. Desde Universidad, elegir ambas rutas en partidas independientes y comprobar textos hasta Emérito.

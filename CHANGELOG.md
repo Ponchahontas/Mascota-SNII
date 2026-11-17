@@ -1,5 +1,13 @@
 # Historial de cambios
 
+## Mantenimiento de calidad — 17 de noviembre de 2026 (segunda revisión documental)
+
+- Incorporado un protocolo de pruebas manuales que separa resultados observados, fallos y casos aún no probados.
+- Añadidas plantillas de reporte de errores y pull requests, con verificación de compatibilidad de partidas, accesibilidad y respaldo de evidencia.
+- Actualizado `tests/PLAN.md`, que todavía mencionaba solo v0.10.0; agregado un test de documentación para las nuevas guías.
+- Sin cambios en las reglas, economía, rutas, sprites ni estructura de la partida: v0.12.0 sigue siendo el MVP funcional.
+
+
 ## Mantenimiento documental y comentarios — 17 de noviembre de 2026 (sin cambio de mecánicas)
 
 - Corrige la tabla Markdown del índice y sincroniza portadas, guía técnica e instrucciones para Codex/Work con v0.12.0.

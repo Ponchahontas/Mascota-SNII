@@ -4,6 +4,9 @@
 
 ## Punto de partida para un revisor
 
+El mapa de funciones distingue **tres pasos diferentes**: la UI muestra una opción, el motor calcula un cambio en una copia y la transacción guarda el resultado. Una interacción que parece completada visualmente no debe ganar recompensas hasta que el guardado se confirme. Para comprobarlo en una partida real, sigue el [protocolo de verificación manual](../04-calidad/VERIFICACION_MANUAL.md).
+
+
 1. Ejecutar `npm install`, `npm run typecheck`, `npm test` y `npm run build`.
 2. Leer [Arquitectura](ARQUITECTURA.md) y [Guía de lectura](GUIA_DE_LECTURA_CODIGO.md), luego seguir una acción desde `src/ui/app.ts` hasta `src/core/game-coordinator.ts` y `src/core/persistence.ts`.
 3. Comparar la [matriz de requisitos](../01-proyecto/AUDITORIA_CUMPLIMIENTO_2026_11_06.md) con el [estado actual](../01-proyecto/ESTADO_ACTUAL.md). La matriz de noviembre 6 es un corte histórico: los 90 casos avanzados llegaron en v0.12.0.

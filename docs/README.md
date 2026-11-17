@@ -19,6 +19,7 @@ Empieza por este índice. Las especificaciones históricas se preservan en [`his
 | Explicar invariantes y revisar comentarios | [Contratos, comentarios y mantenimiento](03-tecnica/CONTRATOS_Y_COMENTARIOS.md) |
 | Revisar guardado y comandos | [Persistencia y comandos](03-tecnica/PERSISTENCIA_Y_COMANDOS.md) |
 | Revisar pruebas y validación manual | [Pruebas y aceptación](04-calidad/PRUEBAS_Y_ACEPTACION.md) |
+| Probar el juego antes de entregar una versión | [Recorrido de verificación manual](04-calidad/VERIFICACION_MANUAL.md) |
 | Instalar/desplegar | [Instalación y Netlify](05-publicacion/INSTALACION_Y_NETLIFY.md) |
 | Distinguir ficción de reglas oficiales | [Fuentes y advertencias](06-normativa/FUENTES_Y_ADVERTENCIAS.md) |
 | Consultar decisiones antiguas | [Archivo histórico](historico/README.md) |
