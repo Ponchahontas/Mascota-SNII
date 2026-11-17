@@ -1,5 +1,14 @@
 # Historial de cambios
 
+## Mantenimiento documental y comentarios — 17 de noviembre de 2026 (sin cambio de mecánicas)
+
+- Corrige la tabla Markdown del índice y sincroniza portadas, guía técnica e instrucciones para Codex/Work con v0.12.0.
+- Actualiza el mapa de los 90 casos de investigación y los límites de pruebas automáticas frente a validación manual.
+- Añade una guía de contratos/comentarios para revisores externos y documenta invariantes en la interfaz, los casos y las rutas, sin alterar su lógica.
+- Añade una prueba que detecta desfases de versión y un índice documental mal formado.
+- No modifica `GameSave`, reglas económicas, identificadores persistidos, SVG ni comportamiento de la PWA.
+
+
 ## v0.12.0 — Casos aplicados para las nueve áreas
 
 - Se incorporan 90 casos con escenario, decisión, distractores plausibles, pista y retroalimentación; abarcan Universidad a Emérito en las nueve áreas.

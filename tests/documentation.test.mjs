@@ -16,6 +16,7 @@ const documents = [
   'docs/02-juego/JUGABILIDAD_Y_BALANCE.md',
   'docs/02-juego/PEDAGOGIA_Y_ESTACIONES.md',
   'docs/03-tecnica/ARQUITECTURA.md',
+  'docs/03-tecnica/CONTRATOS_Y_COMENTARIOS.md',
   'docs/03-tecnica/PERSISTENCIA_Y_COMANDOS.md',
   'docs/04-calidad/PRUEBAS_Y_ACEPTACION.md',
   'docs/05-publicacion/INSTALACION_Y_NETLIFY.md',
@@ -48,4 +49,21 @@ test('la documentación vigente señala las nueve áreas sin presentar el juego 
   assert.match(guide, /126 misiones/);
   assert.match(guide, /no equivalen/i);
   assert.match(readme, /partidas antiguas/i);
+});
+
+
+test('portadas y guías activas mantienen la versión y un índice Markdown válido', () => {
+  // Evita una documentación con varias versiones y un índice cuyas filas
+  // queden fuera de la tabla; no evalúa la calidad pedagógica ni la pantalla.
+  const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
+  const readme = readFileSync('README.md', 'utf8');
+  const index = readFileSync('docs/README.md', 'utf8');
+  const next = readFileSync('CONTINUAR_EN_CODEX_O_WORK.md', 'utf8');
+  const guide = readFileSync('docs/03-tecnica/GUIA_DE_LECTURA_CODIGO.md', 'utf8');
+  assert.ok(readme.includes('**MVP v' + pkg.version + '**'), 'README desfasado');
+  assert.ok(index.includes('(v' + pkg.version + ')'), 'Índice desfasado');
+  assert.ok(next.includes('Academic Pet v' + pkg.version), 'Continuidad desfasada');
+  assert.ok(guide.includes('**Versión de referencia:** ' + pkg.version), 'Guía técnica desfasada');
+  assert.match(index, /\| Objetivo \| Documento \|\r?\n\|\s*[-:]+\s*\|\s*[-:]+\s*\|/);
+  assert.ok(existsSync('docs/03-tecnica/CONTRATOS_Y_COMENTARIOS.md'));
 });

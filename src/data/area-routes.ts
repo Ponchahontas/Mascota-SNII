@@ -171,11 +171,17 @@ const STAGE_COPY:readonly (readonly [string,string,string,string])[]=[
  ]
 ];
 
+/** Vista de una misión: `correct` es un índice calculado, no un dato persistente. */
 export interface FieldChallenge {stageIndex:number;title:string;scene:string;question:string;options:readonly [string,string,string];correct:0|1|2;hint:string;explanation:string;}
 
 /**
- * Produce una misión de campo para área x etapa. Mantiene tema, opciones,
- * índices y premios; solo cambia la narración. Los IDs del guardado permanecen.
+ * Construye la vista de una misión de campo para área × etapa.
+ * En Kínder–Preparatoria usa desafíos escolares; desde Universidad extrae
+ * un caso de `research-cases.ts`, pero conserva el mismo contrato de respuesta.
+ * La rotación de opciones es determinista y el motor valida el índice vigente;
+ * la base IndexedDB guarda el hito por etapa, nunca el texto o letra elegidos.
+ * `branchId` únicamente añade contexto narrativo de la especialización.
+ * No conceder recompensas aquí: eso pertenece a `engine-game.ts`.
  */
 export function fieldChallenge(areaId:string,stageIndex:number,branchId?:string|null):FieldChallenge {
  const entry=AREA_ROUTES[areaId]??AREA_ROUTES.biologia;

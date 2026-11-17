@@ -201,6 +201,9 @@ function activityPanel(){
  * Recorrido educativo por área: escenario temático desde Kínder y dos ramas
  * elegibles desde Universidad. El motor confirma una única recompensa por etapa;
  * estos botones no modifican directamente el guardado ni la economía.
+ * La misión completada se identifica por `fieldMilestones` de la etapa y
+ * sigue mostrando la explicación; no volver a habilitarla al cambiar el área.
+ * El render solo presenta el resultado confirmado por el motor/IndexedDB.
  */
 function areaCareerPanel():string {
  const s=player(),data=AREA_ROUTES[s.areaId]??AREA_ROUTES.biologia;

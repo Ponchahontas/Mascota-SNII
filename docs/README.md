@@ -3,8 +3,8 @@
 Empieza por este índice. Las especificaciones históricas se preservan en [`historico/`](historico/README.md), pero **no sustituyen al código actual**. Si hay discrepancias, verificar los módulos y actualizar la documentación en el mismo cambio.
 
 | Objetivo | Documento |
+| --- | --- |
 | Explorar casos avanzados basados en decisiones | [90 casos de investigación](02-juego/CASOS_DE_INVESTIGACION.md) |
-|---|---|
 | Consultar identidad, nombre y compatibilidad | [Marca y migración segura](01-proyecto/IDENTIDAD_Y_COMPATIBILIDAD.md) |
 | Entender qué existe y qué falta | [Estado actual](01-proyecto/ESTADO_ACTUAL.md) |
 | **Comprobar todos los requisitos solicitados** | **[Auditoría y pendientes (06/11/2026)](01-proyecto/AUDITORIA_CUMPLIMIENTO_2026_11_06.md)** |
@@ -16,6 +16,7 @@ Empieza por este índice. Las especificaciones históricas se preservan en [`his
 | Revisar animaciones y SVG | [Avatares y escenarios](02-juego/AVATARES_Y_ESCENARIOS.md) |
 | Identificar módulos | [Arquitectura](03-tecnica/ARQUITECTURA.md) |
 | Entregar el código a nuevos revisores | [Guía de lectura del código](03-tecnica/GUIA_DE_LECTURA_CODIGO.md) |
+| Explicar invariantes y revisar comentarios | [Contratos, comentarios y mantenimiento](03-tecnica/CONTRATOS_Y_COMENTARIOS.md) |
 | Revisar guardado y comandos | [Persistencia y comandos](03-tecnica/PERSISTENCIA_Y_COMANDOS.md) |
 | Revisar pruebas y validación manual | [Pruebas y aceptación](04-calidad/PRUEBAS_Y_ACEPTACION.md) |
 | Instalar/desplegar | [Instalación y Netlify](05-publicacion/INSTALACION_Y_NETLIFY.md) |

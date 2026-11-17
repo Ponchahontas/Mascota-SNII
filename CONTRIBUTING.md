@@ -14,6 +14,9 @@ Leer [README](README.md), [índice](docs/README.md), [arquitectura](docs/03-tecn
 
 ## Documentación y comentarios
 
+Antes de modificar un contrato público, leer [Contratos y comentarios](docs/03-tecnica/CONTRATOS_Y_COMENTARIOS.md) y actualizar la justificación cuando una decisión cambie. No llenar las funciones de comentarios que solo repitan instrucciones evidentes.
+
+
 - Escribir en **español** los comentarios y la explicación de las reglas. Conservar nombres técnicos en su forma original.
 - Usar **JSDoc/TSDoc** en funciones o contratos públicos: propósito, parámetros, devoluciones, efectos y límites cuando sea relevante.
 - Explicar especialmente el **porqué** de validaciones, fórmulas, compatibilidad, idempotencia, accesibilidad y decisiones educativas. No comentar cada variable trivial.

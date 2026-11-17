@@ -62,7 +62,7 @@ Servidor de desarrollo: `http://localhost:4173`. Compilación de publicación: `
 | `scripts/generate-pets.py` | Generación reproducible de los sprites con Pillow (solo para regenerar) |
 | `tests/` | Pruebas del motor, rutas, persistencia, actividades y assets |
 
-Documentación: **[Identidad y compatibilidad](docs/01-proyecto/IDENTIDAD_Y_COMPATIBILIDAD.md)** · **[Índice general](docs/README.md)** · **[Auditoría de cumplimiento](docs/01-proyecto/AUDITORIA_CUMPLIMIENTO_2026_11_06.md)** · [Guía para revisar el código](docs/03-tecnica/GUIA_DE_LECTURA_CODIGO.md) · [Áreas y especializaciones](docs/02-juego/AREAS_Y_RUTAS.md) · [Casos avanzados](docs/02-juego/CASOS_DE_INVESTIGACION.md) · [Estado real](docs/01-proyecto/ESTADO_ACTUAL.md) · [Pruebas](docs/04-calidad/PRUEBAS_Y_ACEPTACION.md) · [Colaborar](CONTRIBUTING.md) · [Historial](CHANGELOG.md) · [Instrucciones Codex/Work](CONTINUAR_EN_CODEX_O_WORK.md).
+Documentación: **[Identidad y compatibilidad](docs/01-proyecto/IDENTIDAD_Y_COMPATIBILIDAD.md)** · **[Índice general](docs/README.md)** · **[Auditoría de cumplimiento](docs/01-proyecto/AUDITORIA_CUMPLIMIENTO_2026_11_06.md)** · [Guía para revisar el código](docs/03-tecnica/GUIA_DE_LECTURA_CODIGO.md) · [Contratos y comentarios](docs/03-tecnica/CONTRATOS_Y_COMENTARIOS.md) · [Áreas y especializaciones](docs/02-juego/AREAS_Y_RUTAS.md) · [Casos avanzados](docs/02-juego/CASOS_DE_INVESTIGACION.md) · [Estado real](docs/01-proyecto/ESTADO_ACTUAL.md) · [Pruebas](docs/04-calidad/PRUEBAS_Y_ACEPTACION.md) · [Colaborar](CONTRIBUTING.md) · [Historial](CHANGELOG.md) · [Instrucciones Codex/Work](CONTINUAR_EN_CODEX_O_WORK.md).
 
 ## Revisión editorial de las rutas y aventuras
 
@@ -70,7 +70,7 @@ Documentación: **[Identidad y compatibilidad](docs/01-proyecto/IDENTIDAD_Y_COMP
 
 ## Verificaciones y límites
 
-- La versión v0.10.0 pasó 71 pruebas automatizadas. Esta revisión v0.11.0 añade pruebas de identidad y compatibilidad; consultar el resultado de GitHub Actions del commit publicado.
+- **v0.12.0 pasó 84 pruebas automatizadas** en la ejecución de referencia de GitHub Actions. Tras cada actualización, consultar la ejecución del commit publicado y distinguir esta cobertura de la validación manual de accesibilidad, móvil, balance y pedagogía.
 - Hay compatibilidad con partidas antiguas de las **siete áreas**: no se renombra ninguno de sus identificadores, el esquema permanece en v2 y los campos de ruta son opcionales.
 - Pendiente: revisión pedagógica experta, pruebas visuales completas en navegador/móvil, balance longitudinal, minijuegos manipulativos y comprobación de PWA/offline en dispositivos reales.
 - Una especialización cambia la misión de campo y el final narrativo; **no reemplaza automáticamente las seis actividades base de cada etapa**.

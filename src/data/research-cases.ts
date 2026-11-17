@@ -134,8 +134,11 @@ const CASES:Readonly<Record<string,readonly ResearchCaseRow[]>>={
 };
 
 /**
- * Permite revisar casos de Universidad a Emérito sin tocar los demás desafíos.
- * Los casos se muestran una sola vez por combinación de área y etapa.
+ * Consulta un caso sin mutar el banco ni tocar el guardado.
+ * `stageIndex` usa la numeración global 0–13; el desplazamiento `-4` corresponde
+ * a Universidad. Los cuatro niveles escolares no tienen casos en este módulo.
+ * Un ID de área no reconocido se rechaza con `null`: no inventar un caso de
+ * otra disciplina para poder conceder una recompensa.
  */
 export function researchCaseFor(areaId:string,stageIndex:number):ResearchCaseRow|null{
  if(!Number.isInteger(stageIndex)||stageIndex<4||stageIndex>13)return null;

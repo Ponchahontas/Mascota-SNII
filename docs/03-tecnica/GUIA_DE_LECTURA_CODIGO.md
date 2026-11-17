@@ -1,6 +1,6 @@
 # Guía de lectura del código de Academic Pet
 
-**Versión de referencia:** 0.11.0. Esta guía explica qué hace cada parte y cómo revisarla sin alterar reglas o partidas.
+**Versión de referencia:** 0.12.0 (documentación revisada el 17 de noviembre de 2026). Esta guía explica qué hace cada parte y cómo revisarla sin alterar reglas o partidas.
 
 ## Una interacción, de principio a fin
 
@@ -22,7 +22,8 @@
 | `src/data/activity-extras.ts` | Cuatro preguntas adicionales por actividad | Pistas y soluciones deben corresponder al mismo tema. |
 | `src/data/learning-sequences.ts` | Orden de cinco descubrimientos | Índices `0..4` persisten en partidas. |
 | `src/data/scene-world.ts` | Escenarios y estaciones | Unir siempre por `activity.id`. |
-| `src/data/area-routes.ts` | 126 temas de campo y 18 finales | IDs de especialización no se renombran. |
+| `src/data/area-routes.ts` | 126 temas de campo, vínculo con casos y 18 finales | IDs de especialización no se renombran. |
+| `src/data/research-cases.ts` | 90 estudios de caso entre Universidad y Emérito | Orden por área y etapa 4–13; no guardar la letra de respuesta. |
 | `src/data/pet-visuals.ts` | Nueve especies y cuadros | Coincidencia con `AREAS` y nueve SVG. |
 | `scripts/generate-pets.py` | Generación reproducible de sprites | Validar los 14 cuadros tras cambios. |
 | `src/ui/pet-animation.ts` | Emociones y reacciones visuales | No cambiar recursos del juego. |
@@ -38,6 +39,9 @@
 **Modificar persistencia, economía o tiempo offline:** cambiar motor/transacción y tests; verificar migraciones. No editar directamente recursos desde la UI. Evitar asignar premios en el DOM.
 
 ## Estándares de revisión
+
+Consulta también [Contratos, comentarios y mantenimiento](CONTRATOS_Y_COMENTARIOS.md) para comprender las invariantes antes de editar módulos grandes.
+
 
 - Comentarios y JSDoc explican **motivo, contratos, invariantes, cambios peligrosos y compatibilidad**, no cada instrucción obvia.
 - Leer primero [auditoría de requisitos](../01-proyecto/AUDITORIA_CUMPLIMIENTO_2026_11_06.md), [arquitectura](ARQUITECTURA.md) y [pruebas](../04-calidad/PRUEBAS_Y_ACEPTACION.md).

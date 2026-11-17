@@ -1,6 +1,6 @@
 # Estado actual de Academic Pet (repositorio Mascota-SNII)
 
-**Actualizado: 6 de noviembre de 2026.** **MVP v0.12.0**; no significa producto final ni implementación exhaustiva del SNII.
+**Revisado: 17 de noviembre de 2026.** **MVP v0.12.0**; no significa producto final ni implementación exhaustiva del SNII.
 
 ## Implementado
 
@@ -18,7 +18,7 @@
 
 ## Evidencia de pruebas
 
-La auditoría local de v0.11.0 pasó 77 pruebas automatizadas antes de añadir comprobaciones documentales adicionales. La cifra de referencia definitiva depende del último commit y debe revisarse en GitHub Actions. Las pruebas automáticas no certifican la interfaz en dispositivos reales.
+La versión v0.12.0 pasó **84 pruebas automatizadas** en su ejecución de GitHub Actions. La cifra puede variar tras agregar pruebas, por lo que debe verificarse la ejecución correspondiente al commit actual. Las pruebas automáticas no certifican la interfaz en dispositivos reales ni la validez pedagógica.
 
 Consulta también la [auditoría de todos los requisitos](AUDITORIA_CUMPLIMIENTO_2026_11_06.md), que distingue funciones completas, parciales y aún no implementadas.
 

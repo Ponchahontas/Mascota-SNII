@@ -1,4 +1,4 @@
-# Arquitectura técnica — v0.11.0
+# Arquitectura técnica — v0.12.0
 
 Aplicación estática local-first en TypeScript/HTML/CSS/SVG; transpilada a `dist/` por `scripts/build.mjs`. No usa backend para el progreso ordinario. Persistencia con IndexedDB, caché pública con Cache Storage y exportación/importación manual JSON.
 
@@ -13,6 +13,7 @@ Aplicación estática local-first en TypeScript/HTML/CSS/SVG; transpilada a `dis
 - `src/data/stage-activities.ts`: 84 actividades por etapa.
 - `src/data/learning-path.ts`, `activity-extras.ts`, `learning-sequences.ts`: cinco pasos por actividad, con ID estable.
 - **`src/data/area-routes.ts`**: un foco de campo por área y etapa, dos ramas por área, validadores y finales de relato.
+- **`src/data/research-cases.ts`**: 90 escenarios con decisiones, opciones, pista y explicación entre Universidad y Emérito. Los cuatro niveles escolares emplean el banco previo.
 - `src/data/scene-world.ts`: estaciones por etapa y relación por `activity.id`.
 - `src/data/pet-visuals.ts`, `public/pets/`, `scripts/generate-pets.py`: nueve sprites originales (14 cuadros por mascota).
 - `src/ui/app.ts`, `pet-animation.ts` y `src/styles.css`: interacción, movimiento, emociones y elección de rama.

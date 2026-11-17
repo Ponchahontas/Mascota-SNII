@@ -2,7 +2,7 @@
 
 ## Automatizadas
 
-`npm run typecheck`, `npm test`, `npm run build`. `npm test` compila y ejecuta los archivos Node de `tests/`. La versión v0.12.0 pasó **84 pruebas automatizadas** en GitHub Actions; **recontar tras cada cambio** y distinguir pruebas automáticas de pruebas reales en navegador.
+`npm run typecheck`, `npm test`, `npm run build`. `npm test` compila y ejecuta los archivos Node de `tests/`. La versión v0.12.0 registró **84 pruebas automatizadas** en su ejecución de referencia de GitHub Actions; **recontar tras cada cambio** y distinguir pruebas automáticas de pruebas reales en navegador.
 
 `tests/area-routes.test.mjs` cubre la nueva extensión: nueve especies/14 cuadros, 126 misiones, dos especializaciones por área, 18 finales de relato, una recompensa por etapa y compatibilidad con las siete áreas existentes. `tests/documentation.test.mjs` verifica enlaces de las guías actuales. Otras suites cubren motor, cuidado, salud, preguntas, escenas y animación.
 
